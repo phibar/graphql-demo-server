@@ -1,0 +1,34 @@
+{
+	"appVersion": "3.9.0",
+	"schemaVersion": "1.5",
+	"owner": {
+		"username": null,
+		"fullname": null,
+		"email": null
+	},
+	"template": {
+		"description": "Default ToC",
+		"isGlobalDefaultTemplate": true,
+		"name": "Solution Architecture Template",
+		"_id": "template_company_ibm"
+	},
+	"geography": [],
+	"businessUnit": [],
+	"includedArtifacts": [],
+	"industry": [],
+	"technology": [],
+	"technicalCapability": [],
+	"businessCapability": [],
+	"executiveSummary": "",
+	"tag": [],
+	"name": "graphql-demo-server",
+	"_id": "arch_WHitNX6w52W",
+	"status": "Pending",
+	"type": "Solution",
+	"created": null,
+	"numOfCopied": 0,
+	"lastModified": "2026-04-28 07:38:04",
+	"clientName": "",
+	"salesConnectNum": "",
+	"taxonomies": []
+}
